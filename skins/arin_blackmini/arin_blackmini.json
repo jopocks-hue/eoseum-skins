@@ -50,8 +50,41 @@
             "NE",
             "N"
           ]
+        },
+        "gravity_idle": {
+          "sheet": "gravity_idle.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
+          "row": 0,
+          "col": 0,
+          "frames": 1,
+          "fps": 1,
+          "loop": true
         }
+      },
+      "gravity": {
+        "float": true,
+        "aura": false,
+        "headHidden": true
       }
     }
+  },
+  "gravity": {
+    "float": true,
+    "aura": false
   }
 }
