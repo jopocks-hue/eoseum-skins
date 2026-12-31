@@ -1,8 +1,8 @@
 {
   "version": 2,
   "skin_id": "arin_blackmini",
-  "name": "아린 블랙미니 (그라비터)",
-  "class": "grv",
+  "name": "아린 블랙미니 (전 직업 공용)",
+  "class": "*",
   "frame": {
     "width": 192,
     "height": 192
