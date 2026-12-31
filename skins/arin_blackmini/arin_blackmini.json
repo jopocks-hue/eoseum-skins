@@ -74,17 +74,143 @@
           "frames": 1,
           "fps": 1,
           "loop": true
+        },
+        "gravity_move": {
+          "sheet": "gravity_move.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
+          "row": 0,
+          "col": 0,
+          "frames": 9,
+          "fps": 10,
+          "loop": true
+        },
+        "gravity_attack": {
+          "sheet": "gravity_attack.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
+          "row": 0,
+          "col": 0,
+          "frames": 9,
+          "fps": 16,
+          "loop": false,
+          "hitFrame": 2
+        },
+        "attack": {
+          "sheet": "attack.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
+          "row": 0,
+          "col": 0,
+          "frames": 9,
+          "fps": 12,
+          "loop": false,
+          "hitFrame": 2
+        },
+        "cast": {
+          "sheet": "cast.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
+          "row": 0,
+          "col": 0,
+          "frames": 9,
+          "fps": 14,
+          "loop": false,
+          "hitFrame": 2
+        },
+        "ultimate": {
+          "sheet": "ultimate.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
+          "row": 0,
+          "col": 0,
+          "frames": 9,
+          "fps": 12,
+          "loop": false,
+          "hitFrame": 3
         }
       },
       "gravity": {
         "float": true,
         "aura": false,
-        "headHidden": true
+        "headHidden": true,
+        "portrait": "gravity_portrait.png"
       }
     }
   },
   "gravity": {
     "float": true,
-    "aura": false
+    "aura": false,
+    "portrait": "gravity_portrait.png"
   }
 }
