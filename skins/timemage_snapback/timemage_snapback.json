@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "skin_id": "timemage_snapback",
+  "name": "시간술사 스냅백 (스마트워치)",
+  "class": "*",
+  "frame": {
+    "width": 256,
+    "height": 256
+  },
+  "pivot": {
+    "x": 128,
+    "y": 240
+  },
+  "height": 220,
+  "directions": [
+    "S",
+    "SW",
+    "W",
+    "NW",
+    "N"
+  ],
+  "mirror": true,
+  "smoothing": false,
+  "layers": {
+    "outfit": {
+      "image": "sheet.png",
+      "bodyHidden": true,
+      "headHidden": true,
+      "animations": {
+        "idle": {
+          "row": 0,
+          "col": 0,
+          "frames": 1,
+          "fps": 1,
+          "loop": true
+        }
+      }
+    }
+  },
+  "portrait": "portrait.png"
+}
