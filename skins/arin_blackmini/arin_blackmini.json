@@ -147,7 +147,7 @@
           "frames": 9,
           "fps": 12,
           "loop": false,
-          "hitFrame": 2
+          "hitFrame": 4
         },
         "cast": {
           "sheet": "cast.png",
@@ -172,7 +172,7 @@
           "frames": 9,
           "fps": 14,
           "loop": false,
-          "hitFrame": 2
+          "hitFrame": 5
         },
         "ultimate": {
           "sheet": "ultimate.png",
@@ -197,7 +197,7 @@
           "frames": 9,
           "fps": 12,
           "loop": false,
-          "hitFrame": 3
+          "hitFrame": 5
         }
       },
       "gravity": {
