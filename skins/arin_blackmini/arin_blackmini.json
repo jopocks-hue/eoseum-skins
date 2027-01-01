@@ -1,29 +1,28 @@
 {
   "version": 2,
   "skin_id": "arin_blackmini",
-  "name": "아린 블랙미니 (전 직업 공용)",
+  "name": "시간술사 핑크 웨이브 스냅백 (임시 테스트 장착)",
   "class": "*",
   "frame": {
-    "width": 192,
-    "height": 192
+    "width": 256,
+    "height": 256
   },
   "pivot": {
-    "x": 96,
-    "y": 176
+    "x": 128,
+    "y": 240
   },
   "height": 171,
   "directions": [
     "S",
-    "SE",
-    "E",
-    "NE",
-    "N",
-    "NW",
+    "SW",
     "W",
-    "SW"
+    "NW",
+    "N"
   ],
   "mirror": true,
   "smoothing": false,
+  "portrait": "portrait.png",
+  "gravity_portrait": "portrait.png",
   "layers": {
     "outfit": {
       "image": "sheet.png",
@@ -38,37 +37,37 @@
           "loop": true
         },
         "walk": {
-          "row": 8,
+          "row": 5,
           "col": 0,
           "frames": 9,
           "fps": 12,
-          "loop": true,
-          "directions": [
-            "S",
-            "SE",
-            "E",
-            "NE",
-            "N"
-          ]
+          "loop": true
+        },
+        "attack": {
+          "row": 10,
+          "col": 0,
+          "frames": 9,
+          "fps": 14,
+          "loop": false,
+          "hitFrame": 6
+        },
+        "cast": {
+          "row": 10,
+          "col": 0,
+          "frames": 9,
+          "fps": 14,
+          "loop": false,
+          "hitFrame": 6
+        },
+        "ultimate": {
+          "row": 10,
+          "col": 0,
+          "frames": 9,
+          "fps": 14,
+          "loop": false,
+          "hitFrame": 6
         },
         "gravity_idle": {
-          "sheet": "gravity_idle.png",
-          "directions": [
-            "S",
-            "SW",
-            "W",
-            "NW",
-            "N"
-          ],
-          "frame": {
-            "width": 256,
-            "height": 256
-          },
-          "pivot": {
-            "x": 128,
-            "y": 240
-          },
-          "height": 171,
           "row": 0,
           "col": 0,
           "frames": 1,
@@ -76,141 +75,21 @@
           "loop": true
         },
         "gravity_move": {
-          "sheet": "gravity_move.png",
-          "directions": [
-            "S",
-            "SW",
-            "W",
-            "NW",
-            "N"
-          ],
-          "frame": {
-            "width": 256,
-            "height": 256
-          },
-          "pivot": {
-            "x": 128,
-            "y": 240
-          },
-          "height": 171,
-          "row": 0,
-          "col": 0,
-          "frames": 9,
-          "fps": 10,
-          "loop": true
-        },
-        "gravity_attack": {
-          "sheet": "gravity_attack.png",
-          "directions": [
-            "S",
-            "SW",
-            "W",
-            "NW",
-            "N"
-          ],
-          "frame": {
-            "width": 256,
-            "height": 256
-          },
-          "pivot": {
-            "x": 128,
-            "y": 240
-          },
-          "height": 171,
-          "row": 0,
-          "col": 0,
-          "frames": 9,
-          "fps": 16,
-          "loop": false,
-          "hitFrame": 2
-        },
-        "attack": {
-          "sheet": "attack.png",
-          "directions": [
-            "S",
-            "SW",
-            "W",
-            "NW",
-            "N"
-          ],
-          "frame": {
-            "width": 256,
-            "height": 256
-          },
-          "pivot": {
-            "x": 128,
-            "y": 240
-          },
-          "height": 171,
-          "row": 0,
+          "row": 5,
           "col": 0,
           "frames": 9,
           "fps": 12,
-          "loop": false,
-          "hitFrame": 4
+          "loop": true
         },
-        "cast": {
-          "sheet": "cast.png",
-          "directions": [
-            "S",
-            "SW",
-            "W",
-            "NW",
-            "N"
-          ],
-          "frame": {
-            "width": 256,
-            "height": 256
-          },
-          "pivot": {
-            "x": 128,
-            "y": 240
-          },
-          "height": 171,
-          "row": 0,
+        "gravity_attack": {
+          "row": 10,
           "col": 0,
           "frames": 9,
           "fps": 14,
           "loop": false,
-          "hitFrame": 5
-        },
-        "ultimate": {
-          "sheet": "ultimate.png",
-          "directions": [
-            "S",
-            "SW",
-            "W",
-            "NW",
-            "N"
-          ],
-          "frame": {
-            "width": 256,
-            "height": 256
-          },
-          "pivot": {
-            "x": 128,
-            "y": 240
-          },
-          "height": 171,
-          "row": 0,
-          "col": 0,
-          "frames": 9,
-          "fps": 12,
-          "loop": false,
-          "hitFrame": 5
+          "hitFrame": 6
         }
-      },
-      "gravity": {
-        "float": true,
-        "aura": false,
-        "headHidden": true,
-        "portrait": "gravity_portrait.png"
       }
     }
-  },
-  "gravity": {
-    "float": true,
-    "aura": false,
-    "portrait": "gravity_portrait.png"
   }
 }
