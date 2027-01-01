@@ -1,34 +1,53 @@
 {
   "version": 2,
   "skin_id": "arin_blackmini",
-  "name": "아린 초거대 대검 (임시 테스트 · 원본 백업됨)",
+  "name": "아린 블랙미니 (전 직업 상시 각성)",
   "class": "*",
   "frame": {
-    "width": 256,
-    "height": 256
+    "width": 192,
+    "height": 192
   },
   "pivot": {
-    "x": 128,
-    "y": 240
+    "x": 96,
+    "y": 176
   },
   "height": 171,
   "directions": [
     "S",
-    "SW",
-    "W",
+    "SE",
+    "E",
+    "NE",
+    "N",
     "NW",
-    "N"
+    "W",
+    "SW"
   ],
   "mirror": true,
   "smoothing": false,
   "layers": {
     "outfit": {
-      "image": "idle.png",
+      "image": "sheet.png",
       "bodyHidden": true,
       "headHidden": true,
       "animations": {
         "idle": {
-          "sheet": "idle.png",
+          "sheet": "gravity_idle.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
           "row": 0,
           "col": 0,
           "frames": 1,
@@ -36,47 +55,176 @@
           "loop": true
         },
         "walk": {
-          "sheet": "walk.png",
+          "sheet": "gravity_move.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
           "row": 0,
           "col": 0,
-          "frames": 1,
-          "fps": 1,
+          "frames": 9,
+          "fps": 10,
           "loop": true
-        },
-        "attack": {
-          "sheet": "battle.png",
-          "row": 0,
-          "col": 0,
-          "frames": 1,
-          "fps": 1,
-          "hitFrame": 0,
-          "loop": false
-        },
-        "cast": {
-          "sheet": "battle.png",
-          "row": 0,
-          "col": 0,
-          "frames": 1,
-          "fps": 1,
-          "hitFrame": 0,
-          "loop": false
-        },
-        "ultimate": {
-          "sheet": "battle.png",
-          "row": 0,
-          "col": 0,
-          "frames": 1,
-          "fps": 1,
-          "hitFrame": 0,
-          "loop": false
         },
         "gravity_idle": {
           "sheet": "gravity_idle.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
           "row": 0,
           "col": 0,
           "frames": 1,
           "fps": 1,
           "loop": true
+        },
+        "gravity_move": {
+          "sheet": "gravity_move.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
+          "row": 0,
+          "col": 0,
+          "frames": 9,
+          "fps": 10,
+          "loop": true
+        },
+        "gravity_attack": {
+          "sheet": "gravity_attack.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
+          "row": 0,
+          "col": 0,
+          "frames": 9,
+          "fps": 16,
+          "hitFrame": 2,
+          "loop": false
+        },
+        "attack": {
+          "sheet": "gravity_attack.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
+          "row": 0,
+          "col": 0,
+          "frames": 9,
+          "fps": 16,
+          "hitFrame": 2,
+          "loop": false
+        },
+        "cast": {
+          "sheet": "gravity_attack.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
+          "row": 0,
+          "col": 0,
+          "frames": 9,
+          "fps": 16,
+          "hitFrame": 2,
+          "loop": false
+        },
+        "ultimate": {
+          "sheet": "gravity_attack.png",
+          "directions": [
+            "S",
+            "SW",
+            "W",
+            "NW",
+            "N"
+          ],
+          "frame": {
+            "width": 256,
+            "height": 256
+          },
+          "pivot": {
+            "x": 128,
+            "y": 240
+          },
+          "height": 171,
+          "row": 0,
+          "col": 0,
+          "frames": 9,
+          "fps": 16,
+          "hitFrame": 2,
+          "loop": false
         }
       },
       "gravity": {
@@ -91,7 +239,5 @@
     "float": true,
     "aura": false,
     "portrait": "gravity_portrait.png"
-  },
-  "portrait": "gravity_portrait.png",
-  "_note": "idle/walk = PixelLab Generate 8 rotations -> 5 directions S/SW/W/NW/N (SE/E/NE mirror). battle.png (attack/cast/ultimate shared) = approved air_battle Pose B, gravity_idle.png = approved air_idle Pose A, each placed in all 5 rows (rotation failed for airborne sprites)."
+  }
 }
