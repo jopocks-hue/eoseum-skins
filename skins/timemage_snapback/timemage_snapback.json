@@ -33,6 +33,13 @@
           "frames": 1,
           "fps": 1,
           "loop": true
+        },
+        "walk": {
+          "row": 5,
+          "col": 0,
+          "frames": 9,
+          "fps": 12,
+          "loop": true
         }
       }
     }
