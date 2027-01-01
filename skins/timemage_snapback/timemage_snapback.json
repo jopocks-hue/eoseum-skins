@@ -40,6 +40,17 @@
           "frames": 9,
           "fps": 12,
           "loop": true
+        },
+        "attack": {
+          "row": 10,
+          "col": 0,
+          "frames": 9,
+          "fps": 14,
+          "loop": false,
+          "hitFrame": 4,
+          "directions": [
+            "S"
+          ]
         }
       }
     }
