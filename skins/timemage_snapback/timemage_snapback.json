@@ -1,7 +1,7 @@
 {
   "version": 2,
   "skin_id": "timemage_snapback",
-  "name": "시간술사 스냅백 (스마트워치)",
+  "name": "시간술사 핑크 웨이브 스냅백",
   "class": "*",
   "frame": {
     "width": 256,
@@ -11,7 +11,7 @@
     "x": 128,
     "y": 240
   },
-  "height": 220,
+  "height": 171,
   "directions": [
     "S",
     "SW",
@@ -47,10 +47,7 @@
           "frames": 9,
           "fps": 14,
           "loop": false,
-          "hitFrame": 4,
-          "directions": [
-            "S"
-          ]
+          "hitFrame": 6
         }
       }
     }
