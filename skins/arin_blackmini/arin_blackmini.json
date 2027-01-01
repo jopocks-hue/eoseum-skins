@@ -1,7 +1,7 @@
 {
   "version": 2,
   "skin_id": "arin_blackmini",
-  "name": "아린 블랙미니 (전 직업 상시 각성)",
+  "name": "아린 블랙미니 (전 직업 공용)",
   "class": "*",
   "frame": {
     "width": 192,
@@ -31,23 +31,6 @@
       "headHidden": true,
       "animations": {
         "idle": {
-          "sheet": "gravity_idle.png",
-          "directions": [
-            "S",
-            "SW",
-            "W",
-            "NW",
-            "N"
-          ],
-          "frame": {
-            "width": 256,
-            "height": 256
-          },
-          "pivot": {
-            "x": 128,
-            "y": 240
-          },
-          "height": 171,
           "row": 0,
           "col": 0,
           "frames": 1,
@@ -55,28 +38,18 @@
           "loop": true
         },
         "walk": {
-          "sheet": "gravity_move.png",
-          "directions": [
-            "S",
-            "SW",
-            "W",
-            "NW",
-            "N"
-          ],
-          "frame": {
-            "width": 256,
-            "height": 256
-          },
-          "pivot": {
-            "x": 128,
-            "y": 240
-          },
-          "height": 171,
-          "row": 0,
+          "row": 8,
           "col": 0,
           "frames": 9,
-          "fps": 10,
-          "loop": true
+          "fps": 12,
+          "loop": true,
+          "directions": [
+            "S",
+            "SE",
+            "E",
+            "NE",
+            "N"
+          ]
         },
         "gravity_idle": {
           "sheet": "gravity_idle.png",
@@ -148,11 +121,11 @@
           "col": 0,
           "frames": 9,
           "fps": 16,
-          "hitFrame": 2,
-          "loop": false
+          "loop": false,
+          "hitFrame": 2
         },
         "attack": {
-          "sheet": "gravity_attack.png",
+          "sheet": "attack.png",
           "directions": [
             "S",
             "SW",
@@ -172,12 +145,12 @@
           "row": 0,
           "col": 0,
           "frames": 9,
-          "fps": 16,
-          "hitFrame": 2,
-          "loop": false
+          "fps": 12,
+          "loop": false,
+          "hitFrame": 2
         },
         "cast": {
-          "sheet": "gravity_attack.png",
+          "sheet": "cast.png",
           "directions": [
             "S",
             "SW",
@@ -197,12 +170,12 @@
           "row": 0,
           "col": 0,
           "frames": 9,
-          "fps": 16,
-          "hitFrame": 2,
-          "loop": false
+          "fps": 14,
+          "loop": false,
+          "hitFrame": 2
         },
         "ultimate": {
-          "sheet": "gravity_attack.png",
+          "sheet": "ultimate.png",
           "directions": [
             "S",
             "SW",
@@ -222,9 +195,9 @@
           "row": 0,
           "col": 0,
           "frames": 9,
-          "fps": 16,
-          "hitFrame": 2,
-          "loop": false
+          "fps": 12,
+          "loop": false,
+          "hitFrame": 3
         }
       },
       "gravity": {
