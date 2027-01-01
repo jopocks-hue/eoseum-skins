@@ -32,6 +32,36 @@
   <div class="sub">앱 연결 base URL: <code>https://jopocks-hue.github.io/eoseum-skins/skins/</code></div>
 
   <div class="card">
+    <div><strong>아린 초거대 대검</strong><span class="badge new">NEW</span><span class="badge">war · brk · pal · blk</span><span class="badge">5방향 + 미러</span></div>
+    <div class="sub" style="margin:6px 0 0;">skin_id: <code>arin_greatsword</code> · 승인 4컷(땅 idle v5 · 땅 walk v4 · 하늘 idle Pose A · 하늘 battle Pose B)을 PixelLab <b>Generate 8 rotations</b>로 돌려 <b>5방향 S, SW, W, NW, N</b>만 눈으로 골라 정렬 · <b>256×256 칸</b> · 1열×5행(256×1280) · 1프레임 · pivot (128,240) · height 171 · NN 1.6× · <code>mirror:true</code>(SE/E/NE는 SW/W/NW 미러) · <code>smoothing:false</code> · v2 <code>layers.outfit</code> <code>bodyHidden</code>+<code>headHidden</code>(기본 몸·얼굴·무기 숨김) · 대검 끝 잘림 0 · 4직업 공용 <code>class: ["war","brk","pal","blk"]</code>(로더 배열 지원)</div>
+    <table>
+      <tr><th>동작</th><th>언제</th><th>시트</th><th>원본(승인 컷)</th><th>frames</th></tr>
+      <tr><td><code>idle</code></td><td>서기</td><td><code>idle.png</code></td><td>땅 idle v5 — 대검 수직 정면</td><td>1</td></tr>
+      <tr><td><code>walk</code></td><td>걷기</td><td><code>walk.png</code></td><td>땅 walk v4 — 대검 끌기 + 스파크</td><td>1</td></tr>
+      <tr><td><code>attack</code> · <code>cast</code> · <code>ultimate</code></td><td>공격 · 시전 · 필살기 (공용)</td><td><code>battle.png</code></td><td>하늘 battle Pose B — 공중 돌격</td><td>1</td></tr>
+      <tr><td><code>gravity_idle</code></td><td>중력 모드 부유</td><td><code>gravity_idle.png</code></td><td>하늘 idle Pose A — 공중 부유</td><td>1</td></tr>
+    </table>
+    <div class="links">
+      <a href="./skins/arin_greatsword/arin_greatsword.json">JSON 보기</a>
+      <a href="./skins/arin_greatsword/idle.png">idle.png</a>
+      <a href="./skins/arin_greatsword/walk.png">walk.png</a>
+      <a href="./skins/arin_greatsword/battle.png">battle.png</a>
+      <a href="./skins/arin_greatsword/gravity_idle.png">gravity_idle.png</a>
+      <a href="./skins/arin_greatsword/portrait.png">portrait.png</a>
+    </div>
+    <div class="sheet"><img src="./skins/arin_greatsword/idle.png" alt="arin_greatsword idle.png: 5 rows S,SW,W,NW,N x 1 frame, 256x256 cell, 256x1280"></div>
+    <div class="dirs"><code>idle.png</code> · 행 순서(위→아래) S, SW, W, NW, N · 대검을 몸 정중앙에 수직으로 세운 정면 서기 (SE/E/NE는 미러)</div>
+    <div class="sheet"><img src="./skins/arin_greatsword/walk.png" alt="arin_greatsword walk.png: 5 rows S,SW,W,NW,N x 1 frame, 256x256 cell, 256x1280"></div>
+    <div class="dirs"><code>walk.png</code> · 행 순서 위→아래 S, SW, W, NW, N · 대검을 뒤로 끌며 걷는 자세 · 검끝 주황-보라 스파크 (SE/E/NE는 미러)</div>
+    <div class="sheet"><img src="./skins/arin_greatsword/battle.png" alt="arin_greatsword battle.png: 5 rows S,SW,W,NW,N x 1 frame, 256x256 cell, 256x1280"></div>
+    <div class="dirs"><code>battle.png</code> · 행 순서 위→아래 S, SW, W, NW, N · 공중 전방 돌격 자세 — <code>attack</code> / <code>cast</code> / <code>ultimate</code> 공용 (SE/E/NE는 미러)</div>
+    <div class="sheet"><img src="./skins/arin_greatsword/gravity_idle.png" alt="arin_greatsword gravity_idle.png: 5 rows S,SW,W,NW,N x 1 frame, 256x256 cell, 256x1280"></div>
+    <div class="dirs"><code>gravity_idle.png</code> · 행 순서 위→아래 S, SW, W, NW, N · 공중 부유(손바닥 펼침 + 대검 뒤 대각선) — 중력 모드 부유용 (SE/E/NE는 미러)</div>
+    <div style="margin-top:16px;"><strong style="color:#d9c4ff;">초상화</strong> <code>portrait.png</code> · 256×256 RGBA 투명 배경 · <code>gs_ground_idle_1_128.png</code> 상반신 64×64 크롭 4× NN · JSON <code>portrait</code> + <code>gravity.portrait</code>(루트·layers.outfit 양쪽)</div>
+    <div class="portrait"><img src="./skins/arin_greatsword/portrait.png" alt="arin_greatsword portrait.png 256x256"></div>
+  </div>
+
+  <div class="card">
     <div><strong>아린 블랙미니</strong><span class="badge">grv · 그라비터</span><span class="badge">v3 #2</span><span class="badge">평소 모드</span></div>
     <div class="sub" style="margin:6px 0 0;">skin_id: <code>arin_blackmini</code> · v3 #2 (시스루 앞머리 · 펌프스 · 각선미) · 8방향 idle + 5방향 walk(9프레임, SW/W/NW 미러) · v2 outfit 레이어 <code>bodyHidden</code>+<code>headHidden</code> (기본 몸·검은 구슬 숨김) · 192×192 (height 171, pivot 96/176) · 시트 1728×2496</div>
     <div class="links">

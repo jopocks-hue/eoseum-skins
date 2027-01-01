@@ -1,0 +1,102 @@
+{
+  "version": 2,
+  "skin_id": "arin_greatsword",
+  "name": "아린 초거대 대검 (전사·광전사·팔라딘·드래곤 슬레이어)",
+  "class": [
+    "war",
+    "brk",
+    "pal",
+    "blk"
+  ],
+  "frame": {
+    "width": 256,
+    "height": 256
+  },
+  "pivot": {
+    "x": 128,
+    "y": 240
+  },
+  "height": 171,
+  "directions": [
+    "S",
+    "SW",
+    "W",
+    "NW",
+    "N"
+  ],
+  "mirror": true,
+  "smoothing": false,
+  "layers": {
+    "outfit": {
+      "image": "idle.png",
+      "bodyHidden": true,
+      "headHidden": true,
+      "animations": {
+        "idle": {
+          "sheet": "idle.png",
+          "row": 0,
+          "col": 0,
+          "frames": 1,
+          "fps": 1,
+          "loop": true
+        },
+        "walk": {
+          "sheet": "walk.png",
+          "row": 0,
+          "col": 0,
+          "frames": 1,
+          "fps": 1,
+          "loop": true
+        },
+        "attack": {
+          "sheet": "battle.png",
+          "row": 0,
+          "col": 0,
+          "frames": 1,
+          "fps": 1,
+          "hitFrame": 0,
+          "loop": false
+        },
+        "cast": {
+          "sheet": "battle.png",
+          "row": 0,
+          "col": 0,
+          "frames": 1,
+          "fps": 1,
+          "hitFrame": 0,
+          "loop": false
+        },
+        "ultimate": {
+          "sheet": "battle.png",
+          "row": 0,
+          "col": 0,
+          "frames": 1,
+          "fps": 1,
+          "hitFrame": 0,
+          "loop": false
+        },
+        "gravity_idle": {
+          "sheet": "gravity_idle.png",
+          "row": 0,
+          "col": 0,
+          "frames": 1,
+          "fps": 1,
+          "loop": true
+        }
+      },
+      "gravity": {
+        "float": true,
+        "aura": false,
+        "headHidden": true,
+        "portrait": "portrait.png"
+      }
+    }
+  },
+  "gravity": {
+    "float": true,
+    "aura": false,
+    "portrait": "portrait.png"
+  },
+  "portrait": "portrait.png",
+  "_note": "idle/walk = PixelLab Generate 8 rotations -> 5 directions S/SW/W/NW/N (SE/E/NE mirror). battle.png (attack/cast/ultimate shared) = approved air_battle Pose B, gravity_idle.png = approved air_idle Pose A, each placed in all 5 rows (rotation failed for airborne sprites)."
+}
